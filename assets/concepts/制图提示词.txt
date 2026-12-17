@@ -1,0 +1,38 @@
+内置 ImageGen 制图提示词
+输入参考为「溪畔农场-3D概念图-4K.png」。每一项均以“通用提示 + 对应物件 + 构图结尾”生成。正背或正侧两视图在交付时切成两张独立图片，供 Tripo 的多视图输入使用。
+
+通用提示
+Use case: asset extraction and translation into a clean Image-to-3D reference. Image 1 is the approved farm, use it for exact proportions, materials and color. Output a standalone production reference image for Tripo. Preserve the polished fully modeled cozy non-pixel 3D game aesthetic, smoothly rounded matte forms, clear edges and soft painted color. Neutral diffuse studio lighting and no baked directional cast shadow. Plain continuous very pale gray-blue background, no ground plane line, no vignetting, no graphics, letters, writing, labels, sheet dividers, borders or UI. Sharp full-object image, equally sharp from front to back, no depth blur.
+
+01 农夫
+Extract the central human farmer. Create a two-view orthographic turnaround of this SAME character: exactly TWO full-body figures, equally scaled, in a wide horizontal canvas made of two identical invisible halves. Front view centered at x=25% and straight back view centered at x=75%; the midline is empty and each figure fits fully within their half. Camera at chest height. Both views show the same relaxed A-pose, arms diagonally away from torso, fingers grouped, feet separated, body facing dead straight. Straw hat with blue band, short dark hair visible under the hat, cream short-sleeve T-shirt, indigo bib overalls, chest pocket, rounded brown boots. Original chibi proportions and face from the reference, sweet and legible. Completely empty hands, no watering can, no foliage, no action pose. Present clean neutral geometry for humanoid rigging. Hat is level so face is visible frontally. Both silhouettes fully visible including soles, with modest safe margins.
+
+02 白母鸡
+Extract ONE of the white hens from the upper-right run. Single whole standing white farm hen centered, clean three-quarter side-front view, body mostly side-on to show plump egg-shaped silhouette, face turned slightly toward camera. Both separated ochre feet fully visible, folded wings, small red comb and red wattle, golden beak and a fan of upward tail feathers. Cute proportions of the game chicken; exceptionally smooth grouped feather geometry. Include the whole bird, no grass, no ground tile, no eggs, no companions.
+
+03 鸡舍
+Extract the wooden chicken coop building alone from the upper right. Prepare a two-view architectural reference of the SAME modest coop as the farm art, exactly TWO aligned elevations on a wide horizontal canvas using invisible equal halves. Left half x=25%: orthographic straight-on FRONT showing its triangular gable, warm vertical wooden boards, real open square-ish chicken door centered low on the front and black open interior. Right half x=75%: orthographic true SIDE showing the depth, simple wooden side wall and pitched red terracotta roof eave. Identical scale, design and base height, generous space around each, roof and feet intact, leave midline empty. Coop rests on short posts, doorway big enough for a hen. Body and curved roof tiles in warm honey brown and orange-red. Exclude the entrance ramp (will be built to fit), surrounding fence, hen, hay bale, ground, decorations, yard and shadows cast on a plane. No signs or plinth.
+
+04 共用树干
+Create one isolated bare trunk and main scaffold branches for the apple tree in the approved farm image. This single reusable model will support apple foliage and pink flowering crowns built separately. The trunk is sturdy, pleasantly curved, with low branching and a slightly flared flat-cut ground contact, orchard proportions. Show 4 to 6 thick pleasantly tapering branches and a few rounded secondary branch tips, mostly upward/outward, thick enough for a low-poly cozy game; warm honey/chestnut bark with a few broad shallow grooves. No foliage whatsoever, no flowers, no fruit, no hair-thin winter twigs, no stump cut across the top. No dirt, no grass or floor disk. Single trunk, three-quarter whole-object silhouette, matches smooth stylized tree in the source.
+
+05 河岸圆石
+Extract one single medium bluish-grey riverbank boulder like the stones at the right edge of the farm. A round asymmetrical upright, squat dome stone, weighty smooth curved planes with a few broad soft facets and tiny tonal shifts. The whole stone is a single object. Slight moss tint in just one corner, no attached grass, no water, no small rocks, no base. Clean three-quarter view from slightly above.
+
+06 矮河石
+A different single stream-bank stone from the same farm, long and low with a gently slanted top and smoothly beveled angular ends, subtly lavender-grey rock with a warm broad edge. Clearly asymmetric elongated silhouette, length to height about 2.4, large simple shapes. It must make a different outline from a round boulder when rotated. Just one stone in a three-quarter top view, no grass, no water or other objects.
+
+07 扁踏石
+Extract exactly ONE path stepping stone from the dirt path near the farmhouse door. Flat warm grey sandstone slab, broad gently irregular oval/soft rounded polygon top, 5 to 6 very softened corners, walkable horizontal top and low visible side thickness, about one eighth of width. Centered three-quarter elevated view, one single slab, no path, dirt, grass, roots, water or neighboring stones. Soft matte nonpixel stylized farm game asset.
+
+08 干草捆
+Extract the ONE standalone hay bale next to the coop. A rectangular golden straw bundle with gently rounded, slightly bulging edges and two snug brown twine loops wrapping across the top to its sides. Broad stylized layered straw ridges; a few little end tufts. Simple clean whole-object silhouette from a front three-quarter slightly elevated view showing its top, front and one end. Exactly one bale. No chicken, barn, fence, grass, mud, pedestal or extraneous objects. Same compact chunky warm style.
+
+09 阔叶灌木
+Extract a single, low, dense spring-green broadleaf shrub from the grassy edge under the apple trees. Three overlapping mossy domes make a unified low asymmetrical leaf cluster at ground level. Chunky, smoothly curved leaves, restrained variation between leaf green and chartreuse tips, clear simplified foliage volumes (not hundreds of individual twigs). Show the base and complete silhouette, an individual garden shrub for a cozy farm. No flowers, apples, rocks, trees, grass tufts, ground tile or pot. Single three-quarter front view, gently elevated.
+
+双视图结尾（01、03）
+Wide 2:1 companion reference sheet. The two depicted views form a strictly separated pair.
+
+单体结尾（其余物件）
+Square single-object composition. The isolated subject occupies 75–83% of frame, all edges visible with margin.

@@ -1,0 +1,25 @@
+.godot/
+*.import
+*.tmp
+.DS_Store
+._*
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+captures/*
+!captures/.gdignore
+dist/
+*.log
+export_credentials.cfg
+*.p12
+*.key
+*.pem
+*.keystore
+# Godot extracts these from the GLB files during import.
+assets/tripo/*.jpg
+assets/tripo/*.png
+assets/farm/*.jpg
+assets/farm/*.png

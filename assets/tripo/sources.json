@@ -1,0 +1,76 @@
+{
+  "farmer": {
+    "source": "卡通农夫3d模型.glb",
+    "source_bytes": 57473648,
+    "source_triangles": 1941682,
+    "references": [
+      "assets/concepts/01_农夫_正面.png",
+      "assets/concepts/01_农夫_背面.png"
+    ]
+  },
+  "hen": {
+    "source": "奶油色鸡3d模型.glb",
+    "source_bytes": 56585736,
+    "source_triangles": 1933174,
+    "references": [
+      "assets/concepts/02_白母鸡.png"
+    ]
+  },
+  "coop": {
+    "source": "木质小房子3d模型.glb",
+    "source_bytes": 58886408,
+    "source_triangles": 1937966,
+    "references": [
+      "assets/concepts/03_鸡舍_侧面.png",
+      "assets/concepts/03_鸡舍_正面.png"
+    ]
+  },
+  "tree_trunk": {
+    "source": "树状木质3d模型.glb",
+    "source_bytes": 55244080,
+    "source_triangles": 1881102,
+    "references": [
+      "assets/concepts/04_果树花树共用树干.png"
+    ]
+  },
+  "rock_a": {
+    "source": "石头3d模型 (2).glb",
+    "source_bytes": 57738972,
+    "source_triangles": 1989384,
+    "references": [
+      "assets/concepts/05_河岸圆石.png"
+    ]
+  },
+  "rock_b": {
+    "source": "石头3d模型 (1).glb",
+    "source_bytes": 57933400,
+    "source_triangles": 1996736,
+    "references": [
+      "assets/concepts/06_矮河石.png"
+    ]
+  },
+  "stepping_stone": {
+    "source": "岩石3d模型.glb",
+    "source_bytes": 56530384,
+    "source_triangles": 1939200,
+    "references": [
+      "assets/concepts/07_扁踏石.png"
+    ]
+  },
+  "hay_bale": {
+    "source": "稻草捆3d模型.glb",
+    "source_bytes": 57692860,
+    "source_triangles": 1906884,
+    "references": [
+      "assets/concepts/08_扎绳干草捆.png"
+    ]
+  },
+  "shrub": {
+    "source": "密集绿灌木3d模型.glb",
+    "source_bytes": 59054176,
+    "source_triangles": 1978223,
+    "references": [
+      "assets/concepts/09_阔叶灌木.png"
+    ]
+  }
+}

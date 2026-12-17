@@ -1,0 +1,91 @@
+[gd_scene load_steps=10 format=3]
+
+[sub_resource type="StandardMaterial3D" id="Cork"]
+albedo_color = Color(0.57, 0.31, 0.15, 1)
+
+[sub_resource type="StandardMaterial3D" id="Cane"]
+albedo_color = Color(0.94, 0.72, 0.37, 1)
+
+[sub_resource type="StandardMaterial3D" id="ReelMetal"]
+albedo_color = Color(0.25, 0.48, 0.47, 1)
+metallic = 0.28
+roughness = 0.48
+
+[sub_resource type="CylinderMesh" id="Grip"]
+material = SubResource("Cork")
+top_radius = 0.036
+bottom_radius = 0.039
+height = 0.32
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Shaft"]
+material = SubResource("Cane")
+top_radius = 0.022
+bottom_radius = 0.032
+height = 0.72
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="TipSection"]
+material = SubResource("Cane")
+top_radius = 0.012
+bottom_radius = 0.022
+height = 0.52
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Binding"]
+material = SubResource("ReelMetal")
+top_radius = 0.032
+bottom_radius = 0.032
+height = 0.048
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Spool"]
+material = SubResource("ReelMetal")
+top_radius = 0.073
+bottom_radius = 0.073
+height = 0.08
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Hub"]
+material = SubResource("Cane")
+top_radius = 0.031
+bottom_radius = 0.031
+height = 0.095
+radial_segments = 10
+rings = 0
+
+[node name="FishingRod" type="Node3D"]
+
+[node name="Handle" type="MeshInstance3D" parent="."]
+mesh = SubResource("Grip")
+
+[node name="Reel" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.096, -0.055)
+rotation = Vector3(0, 0, 1.5708)
+mesh = SubResource("Spool")
+
+[node name="Hub" type="MeshInstance3D" parent="Reel"]
+mesh = SubResource("Hub")
+
+[node name="Lower" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.516, 0.036)
+rotation = Vector3(0.10, 0, 0)
+mesh = SubResource("Shaft")
+
+[node name="Wrap" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.86, 0.071)
+rotation = Vector3(0.10, 0, 0)
+mesh = SubResource("Binding")
+
+[node name="Upper" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.124, 0.141)
+rotation = Vector3(0.27, 0, 0)
+mesh = SubResource("TipSection")
+
+[node name="Tip" type="Marker3D" parent="."]
+position = Vector3(0, 1.375, 0.21)

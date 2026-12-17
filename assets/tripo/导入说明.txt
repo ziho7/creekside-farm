@@ -1,0 +1,15 @@
+在这里放入带材质的 .glb 文件。重新运行「启动农场.command」会导入新模型。
+
+farmer.glb         草帽农夫
+hen.glb            白母鸡
+coop.glb           鸡舍外壳
+tree_trunk.glb     苹果树树干
+rock_a.glb         河岸圆石
+rock_b.glb         矮河石
+stepping_stone.glb 扁踏石
+hay_bale.glb       干草捆
+shrub.glb          阔叶灌木
+
+项目按每类资产的目标尺寸自动缩放，底部对齐地面。需要改默认朝向和尺寸时，编辑 game/tripo_settings.json 中对应项目的 yaw（角度）和 meters（米）。鸡舍的门朝游戏世界 +Z，农夫和白母鸡的正面也朝 +Z。
+
+农夫包含 Idle、Walk（空手走）、WalkCarry（提工具走）、Water、Harvest、Cast（抛竿）、FishHold（持竿）、LandFish（提鱼出水）八段骨骼动画。右掌的 ToolGrip 用于对齐农具和钓竿，两腿的 Thigh、Shin、Foot 骨骼用来贴合不同高度的地面。母鸡包含 Idle、Walk、Peck 三段动画。鸡舍门槛中心的 RampAnchor 用于对齐坡道，其本地 +Z 指向门外。修改模型时可以保留这些名字，游戏会自动识别。
